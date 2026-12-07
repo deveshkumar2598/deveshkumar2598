@@ -13,7 +13,7 @@ Hey there! This is Devesh.<br>🎓 Computer Science Engineering Student<br>💻 
 ## 🚀 Projects
 - [My-Portfolio](https://github.com/deveshkumar2598/My-Portfolio) - Personal portfolio website 🚧 In progress
 - [Full-Stack-Development](https://github.com/deveshkumar2598/Full-Stack-Development) - Daily learning log: HTML, CSS, JavaScript and Java
-- 
+
 # 📊 GitHub Stats:
 
 ![](https://github-readme-stats.shion.dev/api?username=deveshkumar2598&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
