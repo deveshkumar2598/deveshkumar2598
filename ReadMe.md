@@ -12,7 +12,7 @@ Hey there! This is Devesh.<br>🎓 Computer Science Engineering Student<br>💻 
 
 ## 🚀 Projects
 - [My-Portfolio](https://github.com/deveshkumar2598/My-Portfolio) - Personal portfolio website 🚧 In progress
-- [Full-Stack-Development](https://github.com/deveshkumar2598/Full-Stack-Development) - Daily learning log: HTML, CSS, JavaScript and Java
+- [Full-Stack-Development](https://github.com/deveshkumar2598/Full-Stack-Development) - Daily learning log: HTML, CSS, JavaScript
 
 # 📊 GitHub Stats:
 
